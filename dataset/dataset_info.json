@@ -1,0 +1,20 @@
+{
+    "total_por_classe": 1050,
+    "total_geral": 3150,
+    "classes": [
+        "cesar",
+        "vigenere",
+        "composto"
+    ],
+    "detalhes": {
+        "cesar": {
+            "amostras": 1050
+        },
+        "vigenere": {
+            "amostras": 1050
+        },
+        "composto": {
+            "amostras": 1050
+        }
+    }
+}

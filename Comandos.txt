@@ -1,0 +1,3 @@
+python data/dataset.py
+python model/treinar_modelo.py
+python main.py
